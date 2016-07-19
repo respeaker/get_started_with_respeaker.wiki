@@ -1,5 +1,8 @@
 Welcome to Respeaker wiki!
 
+##Hardware
+###Schematic
+###Component Layout
 
 ## Serial console
 + baudrate: 57600
@@ -13,3 +16,4 @@ arecord -M -f S16_LE -r 16000 -c 1 /tmp/sample.wav   # record audio with 16000 s
 aplay -M /tmp/sample.wav  # play wav audio
 madplay music.mp3         # play mp3 audio
 ```
+
