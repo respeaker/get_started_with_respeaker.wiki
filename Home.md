@@ -6,7 +6,8 @@ Welcome to Respeaker wiki!
 ###Schematic
 [Respeaker Core v1.0 alpha1 sch](https://github.com/respeaker/get_started_with_respeaker/raw/master/Respeaker%20Core%20v1.0%20alpha1%20sch.pdf)
 ###Component Layout
-
+[Top Layer](https://github.com/respeaker/get_started_with_respeaker/raw/master/Respeaker%20Core%20v1.0%20alpha1_component%20TOP.pdf)
+![bottom](https://github.com/respeaker/get_started_with_respeaker/raw/master/Respeaker%20Core%20v1.0%20alpha1_component%20BOTTOM.pdf)
 ## Serial console
 + baudrate: 57600
 + [driver for windows xp/7/8](https://github.com/respeaker/get_started_with_respeaker/raw/master/serial.inf)
