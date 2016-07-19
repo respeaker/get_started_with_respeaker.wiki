@@ -1,6 +1,7 @@
 Welcome to Respeaker wiki!
 
 ##Hardware
+![top](https://github.com/respeaker/get_started_with_respeaker/raw/master/top.png)
 ###Schematic
 ###Component Layout
 
