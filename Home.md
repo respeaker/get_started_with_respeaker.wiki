@@ -5,3 +5,11 @@ Welcome to Respeaker wiki!
 + baudrate: 57600
 + [driver for windows xp/7/8](https://github.com/respeaker/get_started_with_respeaker/raw/master/serial.inf)
 + terminal app - on windows, [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) is recommended. on linux/mac, use `screen /dev/xxx 57600`
+
+
+## Record & play
+```
+arecord -M -f S16_LE -r 16000 -c 1 /tmp/sample.wav   # record audio with 16000 sample rate, 16 bit width, 1 channel
+aplay -M /tmp/sample.wav  # play wav audio
+madplay music.mp3         # play mp3 audio
+```
