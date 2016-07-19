@@ -4,7 +4,7 @@ Welcome to Respeaker wiki!
 ![top view](https://github.com/respeaker/get_started_with_respeaker/raw/master/top.png)
 ![bottom view](https://github.com/respeaker/get_started_with_respeaker/raw/master/bottom.png)
 ###Schematic
-[https://github.com/respeaker/get_started_with_respeaker/raw/master/Respeaker%20Core%20v1.0%20alpha1%20sch.pdf](Download pdf)
+[Respeaker Core v1.0 alpha1 sch](https://github.com/respeaker/get_started_with_respeaker/raw/master/Respeaker%20Core%20v1.0%20alpha1%20sch.pdf)
 ###Component Layout
 
 ## Serial console
