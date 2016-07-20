@@ -43,3 +43,17 @@ madplay music.mp3         # play mp3 audio
 ![](http://upload-images.jianshu.io/upload_images/2520252-0ce6392d67e529a8.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 + Connect your headphone to respeaker,  then you can enjoy the music now. 
 
+
+##Speech to text
++ [This](https://github.com/respeaker/microsoft_cognitive_services) is a python example to use Microsoft cognitive services, you can copy it to respeaker. 
+`$ git clone https://github.com/respeaker/microsoft_cognitive_services.git`
++ Get a API key from [Microsoft](https://www.microsoft.com/cognitive-services/en-us/speech-api) and add it to those scripts.
+![](http://upload-images.jianshu.io/upload_images/2520252-2c390cb73fa789f2.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
++ Install required package.
+`$ pip install monotonic`
++ Read audio from microphone.
+`$ python bing_stt_with_vad.py`
+![](http://upload-images.jianshu.io/upload_images/2520252-ec3c85ffa796ec64.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
++ Recognize audio from file (16000 sample rate, 1 channel).
+`$ python bing_recognizer.py`
+![](http://upload-images.jianshu.io/upload_images/2520252-f994108c185df1d1.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
