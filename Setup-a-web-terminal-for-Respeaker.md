@@ -5,7 +5,7 @@ We use [pyxterm](https://github.com/respeaker/pyxterm) to get a web terminal for
 
 ### Get started
 ```
-git clone https://github.com/respeaker/pyxterm /tmp  # files in /tmp will be lost after reboot, copy to sdcard to save it
+git clone https://github.com/respeaker/pyxterm /tmp/pyxterm  # files in /tmp will be lost after reboot, copy to sdcard to save it
 cd /tmp/pyxterm/pyxterm
 python pyxterm.py --auth_type=none --host=192.168.100.1 /bin/sh  # replace the ip with yours
 
