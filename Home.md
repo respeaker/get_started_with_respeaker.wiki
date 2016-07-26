@@ -16,7 +16,7 @@ Welcome to Respeaker wiki!
 + terminal app - on windows, [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) is recommended. on linux/mac, use `screen /dev/xxx 57600`
 
 ## Connect to the Internet
-+ Connect your smart phone/lattop to a Wi-Fi named LinkIt_Smart _xxxxxx and visit 192.168.100.1. After setting a password of respeaker and logining in, you need to select station mode, select a Wi-Fi network and enter the password as the following picture.
++ Connect your smart phone/laptop to a Wi-Fi named LinkIt_Smart _xxxxxx and visit 192.168.100.1. After setting a password of respeaker and logining in, you need to select station mode, select a Wi-Fi network and enter the password as the following picture.
 
 
 ![Station mode setting.jpg](http://upload-images.jianshu.io/upload_images/2520252-f777eb4996096c91.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
