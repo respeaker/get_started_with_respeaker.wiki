@@ -24,8 +24,8 @@ Welcome to Respeaker wiki!
 
 ## Record & play
 ```
-arecord -M -f S16_LE -r 16000 -c 1 --buffer-size=20480 -v /tmp/sample.wav   # record audio with 16000 sample rate, 16 bit width, 1 channel
-aplay -M /tmp/sample.wav  # play wav audio
+arecord -M -f S16_LE -r 16000 -c 1 --buffer-size=204800 -v /tmp/sample.wav   # record audio with 16000 sample rate, 16 bit width, 1 channel
+aplay -M /tmp/sample.wav --buffer-size=204800 -v  # play wav audio
 madplay music.mp3         # play mp3 audio
 ```
 
