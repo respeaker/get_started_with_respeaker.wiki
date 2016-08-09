@@ -1,10 +1,8 @@
 Welcome to Respeaker wiki!
 
 ##Respeaker Core Hardware
-![top view]
-(https://github.com/respeaker/get_started_with_respeaker/raw/master/top.png)
-![bottom view]
-(https://github.com/respeaker/get_started_with_respeaker/raw/master/bottom.png)
+![top view](https://github.com/respeaker/get_started_with_respeaker/raw/master/top.png)
+![bottom view](https://github.com/respeaker/get_started_with_respeaker/raw/master/bottom.png)
 ###Features
 - **AI7688 WiFi Module**
   - Embedded MIPS24KEc(575/580 MHz) with 64KB I-Cache and 32KB D-Cache
@@ -44,8 +42,7 @@ Welcome to Respeaker wiki!
 
 [Bottom Layer](https://github.com/respeaker/get_started_with_respeaker/raw/master/Respeaker%20Core%20v1.0%20alpha1_component%20BOTTOM.pdf)
 ##Respeaker Microphone Array Hardware
-[Top View]
-(http://upload-images.jianshu.io/upload_images/2520252-5a4331aca1489d2d.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![Top View](http://upload-images.jianshu.io/upload_images/2520252-5a4331aca1489d2d.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 ###Description
 Respeaker Microphone Array is an expansion board for Repeaker which is defined for helping people who want to create themselves’ voice assistant and speaker system. It helps the Respeaker recognize people’s voice when playing music or the user is far away from Respeaker.
 ###Features
@@ -73,7 +70,7 @@ Respeaker Microphone Array is an expansion board for Repeaker which is defined f
   - Cirrus DAC CS43L32.
   - 24 or 16bit 16kHz stereo output.
   - 88 mW Power Into Stereo 16 Ω @ 2.5 V.
-- Clock Sync
+- Clock Sync：
   - On board PLL.
   - Programmable sample clock for DAC,MIC.
 	(Disable if DSP is used in XVSM-2000).
