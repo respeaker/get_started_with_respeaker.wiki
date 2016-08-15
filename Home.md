@@ -35,12 +35,12 @@ Welcome to Respeaker wiki!
 
 
 ###Schematic
-[Respeaker Core v1.0 alpha1 sch](https://github.com/respeaker/get_started_with_respeaker/raw/master/Respeaker%20Core%20v1.0%20alpha1%20sch.pdf)
+[Respeaker Core v1.0 alpha1 sch](https://github.com/respeaker/get_started_with_respeaker/blob/730e7648daefd1e00a21ce31a8af70d3db24d23c/Respeaker%20Core%20v1.0%20alpha1%20sch.pdf)
 ###Component Layout
-[Top Layer](https://github.com/respeaker/get_started_with_respeaker/raw/master/Respeaker%20Core%20v1.0%20alpha1_component%20TOP.pdf)
+[Top Layer](https://github.com/respeaker/get_started_with_respeaker/blob/730e7648daefd1e00a21ce31a8af70d3db24d23c/Respeaker%20Core%20v1.0%20alpha1_component%20TOP.pdf)
 
 
-[Bottom Layer](https://github.com/respeaker/get_started_with_respeaker/raw/master/Respeaker%20Core%20v1.0%20alpha1_component%20BOTTOM.pdf)
+[Bottom Layer](https://github.com/respeaker/get_started_with_respeaker/blob/730e7648daefd1e00a21ce31a8af70d3db24d23c/Respeaker%20Core%20v1.0%20alpha1_component%20BOTTOM.pdf)
 ##Respeaker Microphone Array Hardware
 ![Top View](http://upload-images.jianshu.io/upload_images/2520252-5a4331aca1489d2d.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 ###Description
