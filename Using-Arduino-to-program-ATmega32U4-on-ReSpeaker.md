@@ -1,20 +1,33 @@
-This tutorial decribes how to program LEDs and touch buttons connected to the ATmega32U4 MCU and how to communicate between ATmega32U4 and MT7688.
-On ReSpeaker, ATmega32U4 is in charge of the LEDs control and touch buttons detect while MT7688 is used for speech recognition, Wi-Fi communication and audio output. And there are 2 communication ways between ATmega32U4 and MT7688: UART connection and SPI bridge. It means you can control MT7688 with touch buttons or awaken the LEDs when MT7688 detects something.
+This tutorial describes how to use Arduino with Light (RGB LEDs) and Touch （capacitive touch sensors) and how to communicate between ATmega32U4 and MT7688.
+On ReSpeaker, ATmega32U4 is in charge of the LEDs control and touch buttons detect while MT7688 is used for speech recognition, Wi-Fi communication and audio input/output. And there are 2 communication ways between ATmega32U4 and MT7688: UART connection and SPI bridge. It means you can control MT7688 with touch buttons or awaken the LEDs when MT7688 detects something.
  
 ##1.  Preparation
 - Installing the lastest Arduino IDE(1.6.9)
 - Select Board "Arduino Leonardo" and the right Port
-- Install [Adafruit NeoPixel Library](https://github.com/adafruit/Adafruit_NeoPixel)(to program LEDs)
-- Install [respeaker_arduino_library](https://github.com/respeaker/respeaker_arduino_library)(to program touch buttons and SPI)
+- Install [respeaker arduino library](https://github.com/respeaker/respeaker_arduino_library)(to play with Light, Touch, Sound and Internet)
 
 
-##2. Program LEDs and touch buttons in Arduino IDE
-- Program LEDs on ReSpeaker with Adafruit NeoPixel Library 
-[Example for programming LEDs](https://github.com/respeaker/respeaker_arduino_library/blob/master/examples/demo/demo.ino)
+##2. Getting started
+[Touch to trigger RGB LEDs](https://github.com/respeaker/respeaker_arduino_library/blob/master/examples/touch/touch.ino)
 - respeaker.h encapsulates touch buttons as interrupt and the interrupt handler will provide the id of touched button(0-7) and the event(touch "0" or release "1"). So you just need to add your code in the interrupt handler to program touch buttons.
 ```arduino
+#include "respeaker.h"
+
+
+void setup() {
+  respeaker.begin();
+  respeaker.attach_touch_handler(touch_event);  // add touch event handler
+}
+void loop() {}
+
+// id: 0 ~ 7 - touch sensor id; event: 1 - touch, 0 - release
 void touch_event(uint8_t id, uint8_t event) {
-//handle something here
+  if (event) {
+    respeaker.pixels().set_pixel(id, Pixels::wheel(id * 32));
+  } else {
+    respeaker.pixels().set_pixel(id, 0);
+  }
+  respeaker.pixels().update();
 }
 ```
 
