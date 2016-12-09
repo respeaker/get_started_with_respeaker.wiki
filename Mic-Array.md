@@ -1,3 +1,5 @@
+# For Windows only
+
 The mic array's settings can be accessed through its USB HID endpoint. Here is a python script [mic_array.py](https://github.com/respeaker/get_started_with_respeaker/raw/master/files/mic_array.py) to access the settings.
 
 ## Address based settings
@@ -18,3 +20,5 @@ python mic_array.py w 0 0x00008001    # change LEDs to blue
 python mic_array.py r 0               # read current mode of LEDs
 ```
 
+# Linux
+Try [node-hide](https://github.com/node-hid/node-hid)
