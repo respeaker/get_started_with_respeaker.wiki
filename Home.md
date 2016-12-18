@@ -42,7 +42,7 @@ Welcome to Respeaker wiki!
 
 [Bottom Layer](https://github.com/respeaker/get_started_with_respeaker/blob/730e7648daefd1e00a21ce31a8af70d3db24d23c/Respeaker%20Core%20v1.0%20alpha1_component%20BOTTOM.pdf)
 ##Respeaker Microphone Array Hardware
-![Top View](http://upload-images.jianshu.io/upload_images/2520252-5a4331aca1489d2d.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![Top View](https://github.com/respeaker/get_started_with_respeaker/blob/master/img/micarray.png?raw=true)
 ###Description
 Respeaker Microphone Array is an expansion board for Repeaker which is defined for helping people who want to create themselves’ voice assistant and speaker system. It helps the Respeaker recognize people’s voice when playing music or the user is far away from Respeaker.
 ###Features
