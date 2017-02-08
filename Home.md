@@ -1,5 +1,6 @@
-Welcome to Respeaker wiki!
+Welcome to ReSpeaker OLD wiki!
 
+# The latest document is at [https://github.com/respeaker/get_started_with_respeaker](https://github.com/respeaker/get_started_with_respeaker)
 ##Respeaker Core Hardware
 ![top view](https://github.com/respeaker/get_started_with_respeaker/raw/master/top.png)
 ![bottom view](https://github.com/respeaker/get_started_with_respeaker/raw/master/bottom.png)
