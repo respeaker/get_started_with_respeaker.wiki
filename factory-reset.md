@@ -13,7 +13,7 @@ We can add `firstboot` to sd card's `autorun` to perform a factory reset. For ex
 ```
 #!/bin/sh
 
-if [ -f /tmp/run/mountd/mmcblk0p1/reset_once ]; then
+if [ ! -f /tmp/run/mountd/mmcblk0p1/reset_once ]; then
     firstboot
     touch /tmp/run/mountd/mmcblk0p1/reset_once
     reboot -f
