@@ -1,3 +1,5 @@
+> Please use a sd card as extroot to provide enough storage, see https://github.com/respeaker/get_started_with_respeaker/blob/master/QuickStart.md#use-sd-card-to-extend-storage
+
 [Speech recognition module for Python](https://github.com/Uberi/speech_recognition) is a very useful library to test a variety of Speech To Text (STT) engines:
 
 * [CMU Sphinx](http://cmusphinx.sourceforge.net/wiki/) (works offline)
