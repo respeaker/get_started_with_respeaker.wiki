@@ -15,8 +15,9 @@ The USB pinout is
 ![](https://github.com/respeaker/get_started_with_respeaker/raw/master/img/corepinmap.png?raw=true)
 
 1. After we get our hardware ready, we need to download [the latest firmare](https://s3-us-west-2.amazonaws.com/respeaker.io/firmware/ramips-openwrt-latest-LinkIt7688-squashfs-sysupgrade.bin), copy it to a USB storage and rename it as `lks7688.img`
+2. Hold the jog wheel to left and power on respeaker
 2. Open the USB virtual serial port using putty or screen.
-3. Restart the 7688 MPU and then input 5 to select USB upgrade when you see:
+3. Input 5 to select USB upgrade when you see:
 
 ```
 Please choose the operation: 
