@@ -50,3 +50,29 @@ scanning bus 0 for devices... 2 USB Device(s) found
 reading lks7688.img
 
 ```
+
+## Trouble Shooting
+The bootloader starts very fast, it may be already late to choose option 
+If you‘re like me have difficulties to enter bootloader mode, below script may help
+
+
+```bash
+#!/bin/bash
+while true; do
+	if [ -e /dev/ttyACM0 ]; then
+		echo "find device"
+		screen /dev/ttyACM0 57600
+		break
+	fi
+done
+```
+For different OS, the device name `/dev/ttyACM0` maybe a little different, when screen command starts, press **5** as soon as possible.
+
+### Set bootdelay
+Press 4 to enter bootloader command line
+```
+setenv bootdelay 10
+saveenv
+```
+This will let uboot wait 10 seconds before starts Linux kernel. 
+
