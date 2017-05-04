@@ -52,8 +52,8 @@ reading lks7688.img
 ```
 
 ## Trouble Shooting
-The bootloader starts very fast, it may be already late to choose option 
-If you‘re like me have difficulties to enter bootloader mode, below script may help
+The bootloader starts very fast, it may be already late to choose option when you open the terminal tool.
+If you‘re like me have difficulties to enter bootloader mode, below script may help (for Linux only, OSx maybe also OK, Windows doesn't support).
 
 
 ```bash
@@ -66,6 +66,10 @@ while true; do
 	fi
 done
 ```
+This script wait /dev/ttyACM0 device, once is found open it immediately. To use it, unplug the Respeaker, run the script and then plug repeaker back. It should find the device and open it for you. 
+
+To exit screen mode, please `ctrl+a` and then `d`.
+
 For different OS, the device name `/dev/ttyACM0` maybe a little different, when screen command starts, press **5** as soon as possible.
 
 ### Set bootdelay
