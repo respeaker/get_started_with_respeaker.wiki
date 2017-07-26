@@ -27,7 +27,7 @@ if [ ! -f /tmp/run/mountd/mmcblk0p1/done ]; then
     /etc/init.d/alexa stop      # stop alexa if it's running
     mt7688_pinmux set ephy gpio
     cd /etc/arduino
-    avrdude -c linuxgpio -p m32u4 -e -U lfuse:w:0xFF:m -U hfuse:w:0xD8:m -U efuse:w:0xCB:m  -U flash:w:Caterina-ReSpeaker.hex -u -U lock:w:0xEF:m
+    avrdude -c linuxgpio -p m32u4 -e -U lfuse:w:0xFF:m -U hfuse:w:0xD8:m -U efuse:w:0xCB:m  -U flash:w:Caterina-ReSpeaker.hex -u
     touch /tmp/run/mountd/mmcblk0p1/done
 fi
 ```
