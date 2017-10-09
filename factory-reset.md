@@ -38,7 +38,7 @@ If you re-program a new Arduino sketch to the ReSpeaker's ATmega32U4, you can ge
 1. Wi-Fi connection is available
 
   Get it back through OpenWrt, run:
-  ````
+  ```
   /etc/init.d/mopidy stop  # stop mopidy if it's running, mopidy-hallo plugin will use SPI
   /etc/init.d/alexa stop      # stop alexa if it's running
   mt7688_pinmux set ephy gpio
